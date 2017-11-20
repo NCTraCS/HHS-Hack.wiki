@@ -12,12 +12,15 @@ _URL:_ https://www.bea.gov/industry/io_annual.htm
 
 * Current Population Survey (CPS) (Department of Labor)
 _URL1:_ https://www.census.gov/programs-surveys/cps.html
+
 _URL2:_ https://catalog.data.gov/dataset/current-population-survey-labor-force-statistics
 
 * Local Unemployment Statistics- Labor force data by county annual averages (Department of Labor)
 _URL:_ https://catalog.data.gov/dataset/local-area-unemployment-statistics-4a18f
+
 * National EMS Information System (NEMSIS) (Department of Transportation)
 _URL:_ https://nemsis.org/technical-resources/version-3/version-3-data-dictionaries/
+
 * Mortgage Loan Data (Federal Housing Finance Authority)
 _URL:_ https://www.fhfa.gov/DataTools/Downloads/Pages/Public-Use-Databases.aspx
 
@@ -40,8 +43,8 @@ _URL:_ https://bphc.hrsa.gov/datareporting/reporting/index.html
 
 * Area Health Resource File (Health Resources and Services Administration)
 _Description:_ The AHRF data includes county, state, and national-level files in eight broad areas: Health Care Professions, Health Facilities, Population Characteristics, Economics, Health Professions Training, Hospital Utilization, Hospital Expenditures, and Environment. The AHRF data are obtained from more than 50 sources
-
 _URL:_ https://datawarehouse.hrsa.gov/topics/ahrf.aspx
+
 _URL2:_ https://datawarehouse.hrsa.gov/Data/AboutData/DataSources.aspx
 
 * Buprenorphine Treatment Practitioner Locator (Substance Abuse and Mental Health Services Administration)
@@ -57,6 +60,6 @@ _URL:_ https://wwwdasis.samhsa.gov/webt/newmapv1.htm
 * Accidental Drug Related Deaths 2012-June 2017 
 _URL:_ https://catalog.data.gov/dataset/accidental-drug-related-deaths-january-2012-sept-2015
 
-Drug Abuse Warning Network (DAWN-2011) 
+* Drug Abuse Warning Network (DAWN-2011) 
 _Description:_ The Drug Abuse Warning Network (DAWN) is a nationally representative public health surveillance system that has monitored drug related emergency department (ED) visits to hospitals since the early 1970s.
 _URL:_ https://catalog.data.gov/dataset/drug-abuse-warning-network-dawn-2011
