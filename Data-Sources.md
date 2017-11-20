@@ -1,8 +1,15 @@
 ### Data Sets from Federal Government (excluding HHS):
 
 * O*Net Database (Department of Education)
+_Description:_ The O*NET database contains a rich set of variables that describe work and worker characteristics, including skill requirements.
+_URL:_ https://catalog.data.gov/dataset/occupational-information-network-onet-production-database
+
 * National Center for Education Statistics 2016 Outcome Measures (Department of Education)
+_URL:_ https://catalog.data.gov/dataset/national-reporting-system-for-adult-education-2016-17
+
 * Bureau of Economic Analysis Input-Output Accounts (Department of Commerce)
+_URL:_ https://www.bea.gov/industry/io_annual.htm
+
 * Current Population Survey (CPS) (Department of Labor)
 * Local Unemployment Statistics- Labor force data by county annual averages (Department of Labor)
 * National EMS Information System (NEMSIS) (Department of Transportation)
