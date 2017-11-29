@@ -1,3 +1,8 @@
+### Data Sets Supplied by UNC Chapel Hill:
+
+* HUSH-PLUS Patient Data Set
+    * _Description:_ A cohort of patients identified with opiod use or abuse was identified within the local data warehouse at UNC, the Carolina Data Warehouse for health. Data for these patients across a variety of data domains was extracted and de-identified through a locally developed process called 'HUSH-PLUS'. Data domains include: Demographics, Encounter Details, Diagnosis, Procedures, Lab Results, Medication Orders, Vitals and Insurance Coverage
+
 ### Data Sets from Federal Government (excluding HHS):
 
 * O*Net Database (Department of Education)
