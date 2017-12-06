@@ -5,3 +5,7 @@
 
 
 Data: Department of corrections? Trends associated with inmates?
+
+Tools should help address the root causes rather than surface fixes.
+
+For some conditions are there other treatment options for pain other than drugs?
